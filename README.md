@@ -13,7 +13,6 @@ Curates and analyzes the latest news in AI & Automation, Growth Marketing, and B
 - **Automated curation** from 8+ premium sources (TechCrunch, VentureBeat, Marketing Week, SaaStr)
 - **AI-powered analysis** with Claude Sonnet 4 for relevance filtering and insight generation
 - **Strategic insights** tailored for B2B executives
-- **Key metrics** from industry benchmarks (Pitchbook, Gartner, LinkedIn)
 - **Daily updates** via GitHub Actions
 - **Beautiful editorial design** with Lora + Inter typography
 
@@ -154,7 +153,6 @@ Generates `output.html` with:
 - **Header:** Date and title
 - **Sections:** Categorized articles
 - **Articles:** Title, source, summary, insight
-- **Metrics:** Key industry benchmarks
 - **Footer:** Attribution
 
 ---
